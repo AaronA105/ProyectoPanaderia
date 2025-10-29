@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>🍞 El Horno Dorado | Panadería Artesanal</title>
+    
+    <style>
+        body {
+            background-color: #f5f5dc; 
+            color: #4a2c22; 
+            font-family: 'Times New Roman', serif;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #b8860b; 
+            text-shadow: 1px 1px 2px #fff;
+            font-size: 3em;
+            margin-bottom: 5px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #8b4513; 
+            font-style: italic;
+        }
+        
+        h3 {
+            color: #b8860b;
+            border-bottom: 2px solid #b8860b;
+            padding-bottom: 5px;
+            margin-top: 30px;
+        }
+
+        p {
+            text-align: justify;
+            line-height: 1.6;
+            font-size: 1.1em;
+        }
+
+        a {
+            color: #556b2f; 
+            text-decoration: none; 
+            font-weight: bold;
+        }
+        
+        a:hover {
+            color: #8fbc8f; 
+            text-decoration: underline;
+        }
+
+        .contenido {
+            background-color: #ffffff; 
+            border: 1px solid #d2b48c; 
+            border-radius: 10px;
+            padding: 30px; 
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin-top: 20px;
+        }
+
+        .media-container {
+            text-align: center;
+            margin: 20px 0;
+        }
+        
+        .media-container p, .media-container video, .media-container img {
+            text-align: center;
+            margin: 10px auto;
+            display: block; 
+        }
+        
+        .media-container img {
+            border: 4px solid #d2b48c; 
+            max-width: 90%;
+            height: auto;
+            border-radius: 5px;
+        }
+        
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            text-align: center;
+            margin: 20px 0;
+        }
+        
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+        
+        nav ul li a {
+            color: #8b4513;
+            font-size: 1.1em;
+            padding: 5px 10px;
+            border: 1px solid transparent;
+            border-radius: 5px;
+        }
+
+        nav ul li a:hover {
+            background-color: #f0e68c;
+            text-decoration: none;
+        }
+
+        #music-controls {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+            background-color: #ffffff;
+            border: 1px solid #d2b48c;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        #muteButton, #volumeRange {
+            cursor: pointer;
+        }
+
+        #muteButton {
+            background-color: #b8860b; 
+            color: white; 
+            border: none;
+            padding: 8px 12px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        #muteButton:hover {
+            background-color: #8b4513;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="music-controls">
+        <audio id="backgroundMusic" loop muted>
+            <source src="MusicaFondo.mp3" type="audio/mpeg">
+            Tu navegador no soporta el elemento de audio.
+        </audio>
+        
+        <button id="muteButton">🔇 Silenciar</button>
+        
+        <label for="volumeRange" style="color: #4a2c22; font-size: 0.9em;">Volumen:</label>
+        <input type="range" id="volumeRange" min="0" max="1" step="0.1" value="0.5">
+    </div>
+
+    <header>
+        <h1>EL HORNO DORADO</h1>
+        <h2>Panadería y Repostería Artesanal</h2>
+        <hr style="border-color: #d2b48c;">
+    </header>
+
+    <div class="contenido">
+        
+        <nav>
+            <ul>
+                <li><a href="panaderia.html">INICIO</a></li>
+                <li><a href="menu.html">MENÚ</a></li>
+                <li><a href="galeria.html">GALERÍA</a></li>
+                <li><a href="promociones.html">PROMOCIONES</a></li>
+                <li><a href="historia.html">HISTORIA</a></li>
+                <li><a href="contacto.html">CONTACTO</a></li>
+            </ul>
+        </nav>
+        <hr>
+
+        <h3 style="text-align: center;">🎬 Mensaje de Bienvenida de los Propietarios</h3>
+        <div class="media-container">
+            <video width="640" height="360" controls>
+                <source src="VideoBienvenida.mp4" type="video/mp4">
+                Tu navegador no soporta el tag de video.
+            </video>
+            <p style="color: #b8860b; font-weight: bold;">¡Gracias por visitarnos! Conoce nuestra pasión por el pan.</p>
+        </div>
+        
+        <hr>
+
+        <h3>✨ Nuestra Esencia Artesanal</h3>
+        
+        <p>
+            En **El Horno Dorado**, cada pieza es amasada con amor y cocida a la perfección. Usamos solo ingredientes frescos y de la más alta calidad para brindarte un sabor inigualable. Nuestra misión es mantener viva la tradición panadera.
+        </p>
+
+        <div class="media-container">
+            <img src="panaderia_fachada.png" alt="Fachada de la Panadería El Horno Dorado" width="500">
+        </div>
+        <div class="media-container">
+            <img src="pan_icon.png" alt="Icono de Pan Artesanal" width="350">
+        
+        </div>
+        
+        <hr>
+
+        <footer style="text-align: center; font-size: 0.9em; margin-top: 30px;">
+            <p><a href="suscripcion.html">📧 Suscríbete a nuestro Newsletter</a> | &copy; 2025 El Horno Dorado.</p>
+        </footer>
+
+    </div>
+    
+    <script>
+        const music = document.getElementById('backgroundMusic');
+        const muteButton = document.getElementById('muteButton');
+        const volumeRange = document.getElementById('volumeRange');
+        let isMuted = true; 
+
+        music.play().then(() => {
+            music.muted = false; 
+            isMuted = false;
+            muteButton.textContent = '🔊 Música ON'; 
+        }).catch(error => {
+            music.muted = true;
+            isMuted = true;
+            muteButton.textContent = '🔇 Silenciar';
+        });
+
+        muteButton.addEventListener('click', () => {
+            if (isMuted) {
+                music.muted = false;
+                music.play();
+                muteButton.textContent = '🔊 Música ON';
+            } else {
+                music.muted = true;
+                muteButton.textContent = '🔇 Silenciar';
+            }
+            isMuted = !isMuted; 
+        });
+
+        volumeRange.addEventListener('input', () => {
+            music.volume = volumeRange.value;
+            
+            if (volumeRange.value > 0 && music.muted) {
+                music.muted = false;
+                isMuted = false;
+                muteButton.textContent = '🔊 Música ON';
+            }
+            
+            if (volumeRange.value == 0) {
+                muteButton.textContent = '🔇 Silenciar';
+                music.muted = true;
+                isMuted = true;
+            }
+        });
+        
+        music.volume = volumeRange.value;
+
+    </script>
+
+</body>
+</html>
